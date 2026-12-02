@@ -15,9 +15,12 @@ nav{
     justify-content: space-between;
     align-items: center;
 }
-nav h3{
+nav .logo{
     font-size: 45px;
     font-weight: 800;
+}
+nav .logo-highlight{
+    color: #FD6E0A;
 }
 nav ul{
     display: flex;
