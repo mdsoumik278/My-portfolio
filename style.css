@@ -19,6 +19,14 @@ body{
 .orange{
     color: #FD6E0A;
 }
+.orange-bg{
+    background-color: #FD6E0A;
+    
+}
+.tran-bg{
+    background-color: #fd6f0a00;
+    
+}
 /* ----------navbar styles---------- */
 nav{
     display: flex;
@@ -65,4 +73,30 @@ nav ul li .nav-blog{
     border-radius: 5px;
     border: none;
     cursor: pointer;
+}
+
+/* -------banner styles------- */
+.banner{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 200px;
+    margin-top: 50px;
+}
+
+.banner_button #cv-button,
+.banner_button #cv-button-2{
+    /* background-color: #FD6E0A; */
+    font-size: 18px;
+    font-weight: 500;  
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+.banner_button #cv-button-2{
+    border: 1px solid #FD6E0A;
+    color: #FD6E0A;
+}
+.banner_button #cv-button{
+    color: #ffffff;
 }
