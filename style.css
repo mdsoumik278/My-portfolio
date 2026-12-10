@@ -78,9 +78,13 @@ nav ul li .nav-blog{
 /* -------banner styles------- */
 .banner{
     display: flex;
-    justify-content: space-between;
-    margin: 0 200px;
+    justify-content: center;
+    margin: 0;
     margin-top: 50px;
+}
+.banner .banner_content,
+.banner .banner_image{
+    width: 50%;
 }
 
 .banner_button #cv-button,
@@ -99,4 +103,15 @@ nav ul li .nav-blog{
 }
 .banner_button #cv-button{
     color: #ffffff;
+}
+
+.banner_image{
+    background-image: url(images/header_bg.png);
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-size: contain;
+    /* padding: 0 50px 0 0; */ 
+}
+.banner_image img{
+    position: right bottom;
 }
