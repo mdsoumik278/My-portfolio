@@ -82,11 +82,31 @@ nav ul li .nav-blog{
     margin: 0;
     margin-top: 50px;
 }
+.banner_content{
+    gap: 0px;
+}
 .banner .banner_content,
 .banner .banner_image{
     width: 50%;
 }
-
+.banner-main-head{
+    font-size: 85px;
+    font-weight: 800;
+    line-height: 1.1em;
+    margin: 0;
+}
+banner-main-head2 {
+    font-size: 45px;
+    font-weight: 400;
+    line-height: 1.1em;
+    margin: 0;
+}
+.banner_blog{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5em;
+}
+    /* herosection cta buttons */
 .banner_button #cv-button,
 .banner_button #cv-button-2{
     /* background-color: #FD6E0A; */
@@ -97,6 +117,7 @@ nav ul li .nav-blog{
     border: none;
     cursor: pointer;
 }
+
 .banner_button #cv-button-2{
     border: 1px solid #FD6E0A;
     color: #FD6E0A;
@@ -104,7 +125,7 @@ nav ul li .nav-blog{
 .banner_button #cv-button{
     color: #ffffff;
 }
-
+    /* herosection portfolio image */
 .banner_image{
     background-image: url(images/header_bg.png);
     background-repeat: no-repeat;
