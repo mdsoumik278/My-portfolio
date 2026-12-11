@@ -88,6 +88,7 @@ nav ul li .nav-blog{
 .banner .banner_content,
 .banner .banner_image{
     width: 50%;
+    justify-content: space-between;
 }
 .banner-main-head{
     font-size: 85px;
@@ -130,9 +131,12 @@ banner-main-head2 {
     background-image: url(images/header_bg.png);
     background-repeat: no-repeat;
     background-position: right bottom;
-    background-size: contain;
-    /* padding: 0 50px 0 0; */ 
+    
+    background-width: 584px;
+    background-height: 676px;
 }
 .banner_image img{
     position: right bottom;
+    width: 584px;
+    height: 676px;
 }
