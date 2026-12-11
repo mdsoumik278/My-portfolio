@@ -135,7 +135,7 @@ banner-main-head2 {
     background-width: 584px;
     background-height: 676px;
 }
-.banner_image img{
+.banner_image .banner-profile-image{
     position: right bottom;
     width: 584px;
     height: 676px;
