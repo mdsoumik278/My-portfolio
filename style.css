@@ -1,14 +1,12 @@
 *{
     font-family: "Poppins", sans-serif;
 }
-
 body{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     
 }
-
 /* ----------Global colors---------- */
 .dark-black{
     color: #181818;
@@ -21,18 +19,19 @@ body{
 }
 .orange-bg{
     background-color: #FD6E0A;
-    
 }
 .tran-bg{
     background-color: #fd6f0a00;
-    
 }
 /* ----------navbar styles---------- */
 nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin: 2px 200px;
+    margin: 0 164px;
+    border: 1px solid #FD6E0A;
+    border-radius: 20px;
+    padding: -200px 10px;
 }
     /* logo design */
 nav .logo{
@@ -79,18 +78,27 @@ nav ul li .nav-blog{
 .banner{
     display: flex;
     justify-content: space-between;
-    margin: 0 35px 0 230px;
+    align-items: center;
+    padding: 0 35px 0 170px;
+}
+.main-header{
+    background-image: url(images/developer.png), url(images/header_bg.png);
+    /* background-size: cover; */
+    background-repeat: no-repeat;
+    background-position: left top, right bottom;
+    margin: 10px 10px 0 20px;
+    padding: 0 0 0 0;
+    
     
 }
+/* banner content */
 .banner_content{
     gap: 0px;
     max-width: 580px;
+    
 }
-.banner .banner_content,
-.banner .banner_image{
-    width: 50%;
-    /* justify-content: space-around; */
-}
+
+
 .banner-main-head{
     font-size: 85px;
     font-weight: 800;
@@ -129,14 +137,17 @@ banner-main-head2 {
 }
     /* hero-section portfolio image */
 .banner_image{
-    background-image: url(images/header_bg.png);
-    background-repeat: no-repeat;
-    /* background-position: right bottom; */
-    max-width: 1036px;
-    max-height: 518px;
+    padding-bottom: 0px;
 }
 .banner_image .banner-profile-image{
-    justify-content: center;
+    /* justify-content: center;
+    align-items: bottom; */
     width: 584px;
-    height: 676px;
+    height: 673px;
+    object-position: bottom;
+    
 }
+/* img .banner-profile-image{
+    display: block;
+    display: inline;
+} */
