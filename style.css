@@ -41,7 +41,8 @@ body{
 }
 .p-text2{
     font-size: 16px;
-    font-weight: light;
+    font-weight: light;`
+    margin: 0 100px;
 }
 .info-head{
     font-size: 20px;
@@ -209,4 +210,17 @@ nav ul li .nav-blog{
 .card-text{
     font-size: 22px;
     font-weight: 600;
+}
+.card{
+    border: 1px solid #dddddd85;
+    padding: 26px;
+    margin-right: 40px;
+    box-shadow: 0 0 30px 10px rgba(237, 237, 237, 0.5);
+    border-radius: 10px;
+}
+.card-1{
+    border: 1px solid #dddddd85;
+    padding: 20px;
+    box-shadow: 0 0 30px 10px rgba(237, 237, 237, 0.5);
+    border-radius: 10px;
 }
