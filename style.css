@@ -37,6 +37,7 @@ body{
     font-weight: 400;
     display: flex;
     justify-content: center;
+    text-align: center;
 }
 .p-text2{
     font-size: 16px;
@@ -190,9 +191,14 @@ nav ul li .nav-blog{
 .inner-text{
     justify-content: center;
 }
+    /* info */
+    .name, .email, .birthday{
+        border-right: 1px solid #75757585;
+        padding-right: 70px;
+    }
 .info{
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
     padding: 0 20px;
 }
