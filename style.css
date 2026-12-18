@@ -26,10 +26,14 @@ body{
 .head-1{
     font-size: 35px;
     font-weight: 700;
+    display: flex;
+    justify-content: center;
 }
 .p-text{
     font-size: 18px;
     font-weight: 400;
+    display: flex;
+    justify-content: center;
 }
 .p-text2{
     font-size: 16px;
@@ -38,6 +42,9 @@ body{
 .info-head{
     font-size: 20px;
     font-weight: 400;
+}
+.about-section-2{
+    margin: 50px 200px;
 }
 /* ----------navbar styles---------- */
 nav{
@@ -166,4 +173,31 @@ nav ul li .nav-blog{
 
 .about{
     background-color: #FFF8F3;
+    padding: 100px;
+    margin: 100px 200px;
+}
+.inner{
+    /* background-color: #ffffff; */
+    padding: 20px;
+    border: 1px solid black;
+    align-items: center;
+    justify-content: center;
+
+}
+.inner-text{
+    justify-content: center;
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+.about-card{
+    display: flex;
+    justify-content: center;
+}
+.card-text{
+    font-size: 22px;
+    font-weight: 600;
 }
