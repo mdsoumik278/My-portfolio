@@ -42,8 +42,13 @@ body{
 }
 .p-text2{
     font-size: 16px;
-    font-weight: light;`
+    font-weight: 300;
     margin: 0 100px;
+}
+.p-text3{
+    font-size: 16px;
+    font-weight: 300;
+    
 }
 .info-head{
     font-size: 20px;
@@ -51,6 +56,10 @@ body{
 }
 .about-section-2{
     margin: 50px 200px;
+}
+.head-3{
+    font-size: 30px;
+    font-weight: 700;
 }
 /* ----------navbar styles---------- */
 nav{
@@ -226,4 +235,8 @@ nav ul li .nav-blog{
     box-shadow: 0 0 30px 10px rgba(237, 237, 237, 0.5);
     border-radius: 10px;
     gap: 10px;
+}
+.skill{
+    display: flex;
+    justify-content: center;
 }
