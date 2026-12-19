@@ -45,11 +45,7 @@ body{
     font-weight: 300;
     
 }
-.p-text3{
-    font-size: 16px;
-    font-weight: 300;
-    margin: 0 100px 0 0;
-}
+
 .info-head{
     font-size: 20px;
     font-weight: 400;
@@ -60,6 +56,23 @@ body{
 .head-3{
     font-size: 30px;
     font-weight: 700;
+}
+.skill-h3{
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 1.1em;
+    margin-bottom: 18px;
+}
+.skill-h4{
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.1em;
+    margin: 0 2px 0 0;
+}
+.p-text3{
+    font-size: 16px;
+    font-weight: 300;
+    margin: 30px 100px 0 0;
 }
 /* ----------navbar styles---------- */
 nav{
@@ -241,14 +254,7 @@ nav ul li .nav-blog{
     justify-content: space-between;
     
 }
-.skill-h3{
-    font-size: 25px;
-    font-weight: 600;
-}
-.skill-h4{
-    font-size: 20px;
-    font-weight: 500;
-}
+
 .skill-card{
     gap: 14px;
     border-bottom: 1px solid #ddddddc0;
@@ -261,4 +267,9 @@ nav ul li .nav-blog{
     /* border-bottom: 1px solid #ddddddc0; */
     margin-right: 60px;
     
+}
+.about-button{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
 }
